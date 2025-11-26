@@ -8,7 +8,9 @@ import Perfil from "../pages/Perfil.Vue";
 //path -> caminho, o endereço (precisamos escrever minúsculo)
 //component -> componente, qual arquivo será exibido
 // a página inicial terá o caminho com apenas o "/" 
- {path: '/', component: Home }
-  { path: '/mensagem', component: Mensagem }
-  { path: '/perfil', component: Perfil }
+const routes = [
+    { path: '/', component: Home},
+    {path: '/mensagem', component:Mensagem},
+    {path: '/perfil', component:Perfil},
+];
 
